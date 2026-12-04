@@ -128,12 +128,21 @@
         }
       },
       {
+        "package": "swift-http-structured-headers",
+        "repositoryURL": "https://github.com/apple/swift-http-structured-headers.git",
+        "state": {
+          "branch": null,
+          "revision": "933538faa42c432d385f02e07df0ace7c5ecfc47",
+          "version": "1.7.0"
+        }
+      },
+      {
         "package": "swift-http-types",
         "repositoryURL": "https://github.com/apple/swift-http-types",
         "state": {
           "branch": null,
-          "revision": "12358d55a3824bd5fed310b999ea8cf83a9a1a65",
-          "version": "1.0.3"
+          "revision": "bff4b6903cdc99dda49649dd52f46c11cfd3ed50",
+          "version": "1.8.0"
         }
       },
       {
@@ -159,8 +168,8 @@
         "repositoryURL": "https://github.com/apple/swift-nio.git",
         "state": {
           "branch": null,
-          "revision": "635b2589494c97e48c62514bc8b37ced762e0a62",
-          "version": "2.63.0"
+          "revision": "7b21dca05cdb80b9806b3000ccc375d3306544e5",
+          "version": "2.105.3"
         }
       },
       {
@@ -168,8 +177,8 @@
         "repositoryURL": "https://github.com/apple/swift-nio-extras.git",
         "state": {
           "branch": null,
-          "revision": "363da63c1966405764f380c627409b2f9d9e710b",
-          "version": "1.21.0"
+          "revision": "f1f6f772198bee35d99dd145f1513d8581a54f2c",
+          "version": "1.26.0"
         }
       },
       {
@@ -177,8 +186,8 @@
         "repositoryURL": "https://github.com/apple/swift-nio-http2.git",
         "state": {
           "branch": null,
-          "revision": "0904bf0feb5122b7e5c3f15db7df0eabe623dd87",
-          "version": "1.30.0"
+          "revision": "bf446775a1683f5dc13240f56de2f9c55c299431",
+          "version": "1.46.1"
         }
       },
       {
@@ -213,8 +222,8 @@
         "repositoryURL": "https://github.com/apple/swift-system.git",
         "state": {
           "branch": null,
-          "revision": "025bcb1165deab2e20d4eaba79967ce73013f496",
-          "version": "1.2.1"
+          "revision": "640e5755b5826f4437eaeedd366fd776737db62c",
+          "version": "1.9.0"
         }
       },
       {
